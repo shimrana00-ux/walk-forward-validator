@@ -1,2 +1,7 @@
-# walk-forward-validator
-Walk-Forward Validator — Eleanor Ridge financial tool by Shimran Alam
+# Walk Forward Validator
+
+Out-of-sample decay estimate.
+
+Free quant tool from Eleanor Ridge. Education only, not financial advice.
+
+Built by Shimran Alam.
